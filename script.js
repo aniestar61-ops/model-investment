@@ -212,3 +212,35 @@ if (forgotPasswordButton) {
         }
     });
 }
+
+// MODEL INVESTMENT ADMIN PASSWORD UPDATE
+
+supabaseClient.auth.onAuthStateChange(async function(event, session) {
+    if (event === "PASSWORD_RECOVERY") {
+        document.getElementById("passwordResetSection").style.display = "block";
+    }
+});
+
+const passwordResetForm = document.getElementById("passwordResetForm");
+
+if (passwordResetForm) {
+    passwordResetForm.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        const newPassword = document.getElementById("newAdminPassword").value;
+        const message = document.getElementById("passwordResetMessage");
+
+        message.textContent = "Updating password...";
+
+        const { error } = await supabaseClient.auth.updateUser({
+            password: newPassword
+        });
+
+        if (error) {
+            message.textContent = error.message;
+        } else {
+            message.textContent = "Password updated successfully. You can now log in.";
+            passwordResetForm.reset();
+        }
+    });
+}
