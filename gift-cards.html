@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Card Trading | MODEL INVESTMENT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MODEL INVESTMENT</h1>
+    <p>Secure Business. Smart Investment.</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gift-cards.html">Gift Cards</a>
+    </nav>
+</header>
+
+<section class="gift-hero">
+    <h2>Buy & Sell Gift Cards</h2>
+    <p>Trade your gift cards with confidence at MODEL INVESTMENT.</p>
+    <a href="#trade" class="gift-button">Start Trading</a>
+</section>
+
+<section class="gift-services">
+    <h2>Our Gift Card Services</h2>
+
+    <div class="gift-card">
+        <h3>Sell Gift Cards</h3>
+        <p>Submit your gift card and receive a verified offer.</p>
+    </div>
+
+    <div class="gift-card">
+        <h3>Check Exchange Rates</h3>
+        <p>View our available gift card rates before trading.</p>
+    </div>
+
+    <div class="gift-card">
+        <h3>Secure Payments</h3>
+        <p>Track your approved transactions and payments.</p>
+    </div>
+</section>
+
+ <section class="gift-categories">
+    <h2>Available Gift Cards</h2>
+    <p>Choose the gift card you want to trade.</p>
+
+    <div class="gift-card">
+        <h3>Amazon Gift Card</h3>
+        <p>Trade your Amazon gift cards with us.</p>
+        <button>Trade Now</button>
+    </div>
+
+    <div class="gift-card">
+        <h3>Apple Gift Card</h3>
+        <p>Exchange your Apple gift cards.</p>
+        <button>Trade Now</button>
+    </div>
+
+    <div class="gift-card">
+        <h3>Steam Gift Card</h3>
+        <p>Convert your Steam gift cards to Naira.</p>
+        <button>Trade Now</button>
+    </div>
+
+    <div class="gift-card">
+        <h3>Google Play Gift Card</h3>
+        <p>Trade your Google Play gift cards.</p>
+        <button>Trade Now</button>
+    </div>
+</section>
+
+
+<section class="trade-form-section" id="trade-form">
+    <h2>Submit Your Gift Card</h2>
+    <p>Fill in your gift card details to request a trade.</p>
+
+    <form id="giftTradeForm">
+
+        <label>Full Name</label>
+        <input type="text" id="customerName"
+        placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="customerEmail"
+        placeholder="Enter your email" required>
+
+        <label>Gift Card Type</label>
+        <select id="giftType" required>
+            <option value="">Select Gift Card</option>
+            <option>Amazon</option>
+            <option>Apple</option>
+            <option>Steam</option>
+            <option>Google Play</option>
+        </select>
+
+        <label>Gift Card Value (USD)</label>
+        <input type="number" id="giftValue"
+        placeholder="Enter card value" min="1" required>
+
+        <button type="submit">Submit Trade Request</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 MODEL INVESTMENT. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
