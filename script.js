@@ -203,7 +203,9 @@ if (forgotPasswordButton) {
 
         message.textContent = "Sending password reset link...";
 
-        const { error } = await supabaseClient.auth.resetPasswordForEmail(email);
+        const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
+    redirectTo: "https://aniestar61-ops.github.io/model-investment/admin.html"
+});
 
         if (error) {
             message.textContent = "Error: " + error.message;
